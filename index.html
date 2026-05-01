@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dekorace a spodní prádlo Sadová</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section id="uvod" class="hero">
+        <div class="hero-content">
+            <h1>Dekorace a spodní prádlo</h1>
+            <h2 class="gold-text">Sadová Opava</h2>
+            <div class="hero-description">
+                <p>Vítejte v našem rodinném obchůdku. Nabízíme široký výběr kvalitního spodního prádla značky Linia a originální bytové dekorace, které zútulní váš domov.</p>
+            </div>
+            <button class="btn-primary" onclick="scrollSection('zbozi')">VSTOUPIT DO OBCHODU</button>
+        </div>
+    </section>
+
+    <section id="zbozi" class="split-section">
+        <div class="side-image img-light-1"></div>
+        <div class="container">
+            <h2 class="section-title">Naše zboží</h2>
+            
+            <h3 class="cat-label"><i class="fas fa-heart"></i> Spodní prádlo Linia</h3>
+            <div class="product-grid">
+                <div class="card" onclick="openModal('Podprsenka Ivana', '649 Kč', 'Bezešvá vyztužená podprsenka z kolekce Linia. Skvěle sedí.')">
+                    <h3>Podprsenka Ivana</h3><p class="price">649 Kč</p>
+                </div>
+                <div class="card" onclick="openModal('Podprsenka Diana', '720 Kč', 'Elegantní krajkový model pro perfektní oporu.')">
+                    <h3>Podprsenka Diana</h3><p class="price">720 Kč</p>
+                </div>
+                <div class="card" onclick="openModal('Noční košilka', '890 Kč', 'Příjemný materiál pro váš pohodlný spánek.')">
+                    <h3>Noční košilka</h3><p class="price">890 Kč</p>
+                </div>
+                <div class="card" onclick="openModal('Kalhotky bavlněné', '199 Kč', 'Klasický střih, vysoký podíl bavlny.')">
+                    <h3>Kalhotky bavlněné</h3><p class="price">199 Kč</p>
+                </div>
+            </div>
+
+            <div class="spacer"></div>
+
+            <h3 class="cat-label"><i class="fas fa-home"></i> Bytové dekorace</h3>
+            <div class="product-grid">
+                <div class="card" onclick="openModal('Keramický anděl', '450 Kč', 'Ručně zdobený anděl, výška 20 cm.')">
+                    <h3>Keramický anděl</h3><p class="price">450 Kč</p>
+                </div>
+                <div class="card" onclick="openModal('Dřevěná lucerna', '890 Kč', 'Stylová lucerna pro útulnou atmosféru.')">
+                    <h3>Dřevěná lucerna</h3><p class="price">890 Kč</p>
+                </div>
+                <div class="card" onclick="openModal('Vonná svíčka', '320 Kč', 'Dlouhá výdrž a příjemná vůně do bytu.')">
+                    <h3>Vonná svíčka</h3><p class="price">320 Kč</p>
+                </div>
+                <div class="card" onclick="openModal('Andělská křídla', '550 Kč', 'Závěsná dekorace v bílo-zlatém provedení.')">
+                    <h3>Andělská křídla</h3><p class="price">550 Kč</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="doba" class="split-section">
+        <div class="side-image img-light-3"></div>
+        <div class="container">
+            <h2 class="section-title">Otevírací doba</h2>
+            <div class="opening-card">
+                <div class="opening-row"><span>Pondělí</span><strong>9:00 - 17:00</strong></div>
+                <div class="opening-row"><span>Úterý</span><strong>9:00 - 17:00</strong></div>
+                <div class="opening-row"><span>Středa</span><strong>9:00 - 17:00</strong></div>
+                <div class="opening-row"><span>Čtvrtek</span><strong>9:00 - 17:00</strong></div>
+                <div class="opening-row closed"><span>Pátek</span><strong>Zavřeno</strong></div>
+                <div class="opening-row closed"><span>Sobota</span><strong>Zavřeno</strong></div>
+                <div class="opening-row closed"><span>Neděle</span><strong>Zavřeno</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontakt" class="split-section">
+        <div class="side-image img-light-2"></div>
+        <div class="container">
+            <h2 class="section-title">Kontakt</h2>
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="info-item"><i class="fas fa-phone"></i> 724 135 237</div>
+                    <div class="info-item"><i class="fas fa-envelope"></i> muller.vl@seznam.cz</div>
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i> Sadová 233/19, Opava</div>
+                    <a href="https://www.facebook.com/www.darkyopava.cz" target="_blank" class="fb-button">Facebook stránka</a>
+                </div>
+                <div class="map-box">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2564.062835973752!2d17.894523099999998!3d49.9442602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4713f019014164b3%3A0x6d97c76785890886!2zU2Fkb3bDoCAyMzMvMTksIDc0NiAwMSBPcGF2YQ!5e0!3m2!1scs!2scz!4v1715600000000!5m2!1scs!2scz" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">×</span>
+            <h2 id="modalTitle" class="gold-text"></h2>
+            <p id="modalPrice" class="modal-price"></p>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <nav class="nav-bar">
+        <button onclick="scrollSection('uvod')"><i class="fas fa-home"></i><span>Domů</span></button>
+        <button onclick="scrollSection('zbozi')"><i class="fas fa-shopping-bag"></i><span>Zboží</span></button>
+        <button onclick="scrollSection('doba')"><i class="fas fa-clock"></i><span>Doba</span></button>
+        <button onclick="scrollSection('kontakt')"><i class="fas fa-envelope"></i><span>Kontakt</span></button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
